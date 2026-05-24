@@ -1,12 +1,1 @@
-# git_practice
-# git_practice
-# git_practice
-# git_practice
-# git_practice
-# git_practice
-# git_practice
-# git_practice
-# git_practice
-# git_practice
-# git_practice
-# git_practice
+Hello Git and GitHub
